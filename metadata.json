@@ -1,0 +1,5 @@
+{
+  "name": "Générateur de Feuille de Pointage",
+  "description": "Application pour générer et gérer des feuilles de pointage mensuelles avec 4 pointages par jour, exportables vers Google Sheets.",
+  "requestFramePermissions": []
+}
